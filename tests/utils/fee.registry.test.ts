@@ -7,8 +7,8 @@ describe("XPLA fees from the patched chain registry", () => {
   it.each([
     {
       chainName: "xpla",
-      gasPrice: 10_000_000_000_000,
-      feeAmount: "1400000000000000000",
+      gasPrice: 1_200_000_000_000,
+      feeAmount: "168000000000000000",
     },
     {
       chainName: "xplatestnet",

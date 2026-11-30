@@ -10,10 +10,10 @@ index 0cf5493bfa7087fbfa971b12df47cb23a2b2f67c..17ff842116d34f806b06e65647f770f7
 -                lowGasPrice: 280000000000,
 -                averageGasPrice: 280000000000,
 -                highGasPrice: 280000000000
-+                fixedMinGasPrice: 10000000000000,
-+                lowGasPrice: 10000000000000,
-+                averageGasPrice: 10000000000000,
-+                highGasPrice: 10000000000000
++                fixedMinGasPrice: 1200000000000,
++                lowGasPrice: 1200000000000,
++                averageGasPrice: 1200000000000,
++                highGasPrice: 1200000000000
              }]
      },
      staking: {
@@ -48,10 +48,10 @@ index 1e62eb661f2effa3b889e9b0d7c612099ca57068..fc1e9a9aab5ecbd4a4be5a5735a50039
 -                lowGasPrice: 280000000000,
 -                averageGasPrice: 280000000000,
 -                highGasPrice: 280000000000
-+                fixedMinGasPrice: 10000000000000,
-+                lowGasPrice: 10000000000000,
-+                averageGasPrice: 10000000000000,
-+                highGasPrice: 10000000000000
++                fixedMinGasPrice: 1200000000000,
++                lowGasPrice: 1200000000000,
++                averageGasPrice: 1200000000000,
++                highGasPrice: 1200000000000
              }]
      },
      staking: {
